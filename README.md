@@ -20,8 +20,8 @@ This project explores finite impulse response (FIR) filters and convolution usin
 | --- | --- | --- | --- |
 | P-09, 3.1 | Deconvolution experiment for 1-D filters and echo | Maxwell DeHart | [View results](LabP9_Exercise3.1/html/main.html) |
 | P-09, 3.2 | Cascading two systems and image restoration | Nana Ogawa | [View results](LabP9_Exercise3.2/html/main.html) |
-| P-10, 3.1 | Finding edges with a first-difference filter | Nene Ogawa | [View results](LabP10_Exercise3.1/main.html) |
-| P-10, 3.2 | Barcode detection and decoding | Sam Bailey | [View results](LabP10_Exercise3.2/main.html) |
+| P-10, 3.1 | Finding edges with a first-difference filter | Nene Ogawa | [View results](https://github.com/topeka-kansas74/FIR-Filters-Final-Project/blob/main/LabP10_Exercise3.1/main.html) |
+| P-10, 3.2 | Barcode detection and decoding | Sam Bailey | [View results]() |
 
 The links above are intended to display the published MATLAB HTML on the project website. Each HTML file uses PNG images in its own folder; keep those images alongside it.
 
