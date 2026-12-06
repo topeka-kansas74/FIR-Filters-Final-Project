@@ -27,7 +27,7 @@ The links above are intended to display the published MATLAB HTML on the project
 
 ## Running the code
 
-1. Download or clone the repository and open MATLAB.
+1. Download or clone the repository and open MATLAB. 
 2. Set MATLAB's Current Folder to the exercise folder you want to run.
 3. Open that folder's `main.m` and run the entire script.
 4. Review the figures and Command Window output. For section P-09 3.1, enable audio to hear the original and echo clips.
